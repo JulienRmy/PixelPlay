@@ -1,0 +1,28 @@
+Document explicatif :
+
+Notre base de données est constitué de 5 tables : la table utilisateur (user), celle des produits (produit), celle des commentaires (commentaire), celle du panier (panier) et celle des achats effectués (achats).
+
+La première table (user) est constitué des colonnes suivantes : nom, prenom, sexe, user_id, type, rib, adresse, password.
+
+La deuxième table (produit) est constitué des colonnes suivantes : produit_id, user_id, nom, descriptif, prix, image, promotion.
+
+La troisième table (panier) est constitué des colonnes suivantes : produit_id, user_id, nom, prix, image.
+
+La quatrième table (commentaire) est constitué des colonnes suivantes : commentaire_id, produit_id, user_id, commentaire, date_publication, image.
+
+La cinquième et dernière table (achats) est constitué des colonnes suivantes : user_id, nom, prix, date.
+
+La colonne user_id de la table produit est liée à celle de la table user. Les colonnes user_id et produit_id de la table panier sont liées à celles de la table user et produit. La colonne user_id de la table achats est liée à celle de la table user. Les colonnes user_id et produit_id de la table commentaire sont liées à celles de la table user et produit.
+
+
+depuis l’accueil, la page Compte est disponible et permet de se connecter avec un compte classique, professionnel ou simplement de se connecter.
+
+avec un compte vendeur on a acces aux pages Accueils, mes ventes et profil
+avec un compte acheteur on a acces a la boutique
+avec un compte admin on a acces a une page admin pour supprimer comptes et publications
+
+
+
+Dans l’accueil on retrouve les articles en promotions et les recommandation (vente du site internet)
+
+Les promotions en % sont ajouté au prix de l’article et peuvent être ajoutés lors de la creation d’une mise en vente

@@ -1,0 +1,47 @@
+
+.header2{
+	background-color: #272727;
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	height: 69px;
+	width: 100%;
+	display: flex;
+	transition: height 1s;
+	z-index: 3;
+}
+.header2 .logo{
+	position: fixed;
+	top: 3px;
+	left: 1px;
+	width: 62px;
+	z-index: 4;
+}
+
+.header2 .barre{
+	height: 100%;
+	width: 10px;
+	margin-right: 4px;
+	margin-left: 0px;
+	z-index: 3;
+}
+.header2 .barre1{
+	background-color: #E21E28;
+}
+.header2 .barre2{
+	background-color: #F7881F;
+}
+.header2 .barre3{
+	background-color: #EFBF2F;
+}
+.header2 .barre4{
+	background-color: #C4CE8F;
+}
+.header2 .barre5{
+	background-color: #6EA88F;
+}
+.header2 .barre6{
+	background-color: #2F7B6E;
+	width: 100%;
+	margin-right: 0px;
+}

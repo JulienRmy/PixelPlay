@@ -1,0 +1,71 @@
+.logcontainer{ /*cadre du formulaire*/
+    position: relative;  /*pouvoir ajuster la hauteur au top (relative par rapport a son parent)*/
+    top: 150px;
+    margin: 0 auto;  /*centré*/
+    width: 40%;
+    background-color: white;
+    border-radius: 10px;  /*bords arrondis*/
+    display: block;
+    padding: 10px 10px 30px 10px; /*espacement du cadre*/
+}
+h1{
+    font-family: Arial;
+}
+.logcontainer a{
+    color: black; /*bleu par default*/
+    float: right;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+.logcontainer .login{
+    height: 280px;
+}
+.logcontainer .signin{
+    height: 400px;
+}
+.logcontainer .prosignin{
+    height: 500px;
+}
+form{
+    padding-bottom:20px; /*espacement avec les lien en dehors*/
+}
+input[type="email"]{
+    width: 80%;
+    height: 25px;
+    margin-bottom: 30px;
+    border: none;   /*pas de bordure moche*/
+    border-bottom: solid grey 2px;
+    font-size: 15px;    
+    padding: 0px 18px; /*décale l'écriture*/
+}
+input[type="password"]{
+    width: 50%;
+    height: 25px;
+    margin-right:50% ; /*espace vide à droite*/
+    margin-bottom: 30px;
+    border: none;
+    border-bottom: solid grey 2px;
+    font-size: 15px;    
+    padding: 0px 18px;
+}
+input[type="text"]{
+    width: 100%;
+    height: 25px;
+    margin-bottom: 30px;
+    border: none;   
+    border-bottom: solid grey 2px;
+    font-size: 15px;    
+    padding: 0px 18px; 
+}
+input[type="radio"]{
+    margin-bottom: 30px;
+}
+input[type="number"]{
+    width: 80%;
+    height: 25px;
+    margin-bottom: 30px;
+    border: none;   
+    border-bottom: solid grey 2px;
+    font-size: 15px;    
+    padding: 0px 18px; 
+}

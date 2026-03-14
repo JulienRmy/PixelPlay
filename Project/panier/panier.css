@@ -1,0 +1,22 @@
+.bandeau{
+	margin-left: 15%;
+}
+.contentpanier{
+	background-color: white;
+	width: 70%;
+	height: 170px;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	margin-bottom:	10px;
+}
+.contentpanier h2{
+	margin: 0;
+}
+.contentpanier h4{ 
+	margin: 0;
+}
+.contentpanier img{
+	margin: 0px 10px;
+}
+

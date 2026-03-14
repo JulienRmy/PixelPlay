@@ -1,0 +1,173 @@
+.footer{
+	background-color: #272727;
+	height: 500px;
+	width: 100%;
+	z-index: 2;	/*en dessous du header*/
+}
+.footer .content{
+	float: left;	/*les textes sont en bloc alignés à gauche*/
+	height: 65%;
+	width: 10%;
+	padding-left: 8%;
+	padding-top: 170px;
+}
+.footer .content a{
+	text-decoration: none;
+	color: white;
+}
+
+
+/*bloc réseaux*/
+
+.footer .reseaux a{
+	text-decoration: none;
+	height: 0;
+}
+.footer .reseaux{
+	padding-left: 21%;
+	padding-top: 216px;
+	height: 204px;
+	width: 	15%;
+	display: flex;	
+	flex-wrap: wrap; /*passe en dessous s'il n'y a plus de place*/
+}
+.footer .insta{
+	width: 52px;
+}
+.footer .facebook{
+	margin-top: 4px;
+	width: 45px;
+}
+.footer .tweeter{
+	width: 50px;
+}
+.footer .tiktok{
+	margin-top: 4px;
+	width: 45px;
+}
+.footer .reseaux img{
+	margin-left: 10px;
+	position: relative;
+}
+
+.footer .backtothefuture{
+	z-index: 2; /*au dessus des barres*/
+	width: 270px;
+	top: 6px;
+	left: 12px;
+}
+
+
+
+/*design du footer*/
+
+
+.footer .footer_design {
+    position: relative;  /*pos relative au footer*/
+}
+
+.footer .barre{
+	position: absolute;  /*absolute par rapport à footer_design*/
+
+}
+.rouge{
+	top: 70px;
+	width: 90%;
+	height: 10px;
+	background-color: #E21E28;
+}
+.orange{
+	width: 100%;
+	height: 10px;
+	background-color: #F7881F;
+	top: 84px;
+}
+.jaune{
+	width: 95%;
+	height: 10px;
+	background-color: #EFBF2F;
+	top: 98px;
+}
+.jaune2{
+	background-color: #EFBF2F;
+	top: 108px;
+	width: 10px;
+	height: 210px;
+	left: calc(95% - 10px);  /*position voulue - la moitié de la barre */
+}							 /*pour ne pas avoir de problème avec les %*/
+.vertc{
+	width: 80%;
+	height: 10px;
+	background-color: #C4CE8F;
+	top: 112px;
+}
+.vertc2{
+	top: 112px;
+	width: 10px;
+	height: 40px;
+	left: calc(80% - 10px);
+	background-color: #C4CE8F;
+}
+.vertc3{
+	top: 152px;
+	width: 14.7%;
+	height: 10px;
+	left: calc(80% - 10px);
+	background-color: #C4CE8F;
+}
+.vert{
+	width: 75%;
+	height: 10px;
+	background-color: #6EA88F;
+	top: 126px;
+}
+.vert2{
+	top: 126px;
+	width: 10px;
+	height: 60px;
+	left: calc(75% - 10px);
+	background-color: #6EA88F;
+}
+.vert3{
+	top: 186px;
+	width: 19.2%;
+	height: 10px;
+	left: calc(75% - 10px);
+	background-color: #6EA88F;
+}
+.vert4{
+	top: 186px;
+	width: 10px;
+	height: 240px;
+	left: calc(93.8% - 10px);
+	background-color: #6EA88F;
+}
+.footer img{
+	position: 	absolute;
+}
+
+.red_bike{
+	top: 54px;
+	left: 89.6%;
+	width: 42px;
+}
+.yellow_bike{
+	top: 310px;
+	left: calc(95% - 26px);
+	width: 42px;
+}
+.green_bike{
+	top: 418px;
+	left: calc(93.8% - 26px);
+	width: 42px;
+}
+.explosion{
+	top: 135px;
+	left: calc(94.7% - 32px);
+	width: 44px;
+}
+
+
+
+
+

@@ -1,0 +1,24 @@
+
+body{
+	background-color: #272727; /*change la couleur de la barre de défilement sur firefox*/
+	padding: 0; 
+	margin: 0;
+}
+.container{  /*comprend tout sauf le header*/
+	display: flex; 
+	flex-wrap: wrap;
+}
+.centre{ 
+	margin-top: 69px;
+	height: 815px; /* à ajuster selon le contenu */
+	width: 100%;
+	background-color: #E4E4E4;
+}
+
+.centre_shop{ 
+	margin-top: 69px;
+	height: 815px; /* à ajuster selon le contenu */
+	width: calc(100% - 400px); /* 100% - la sidebar */
+	background-color: #E4E4E4;
+}
+

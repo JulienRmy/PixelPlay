@@ -1,0 +1,23 @@
+.sidebar{
+	margin-top:69px;
+	background-color: #272727;
+	height: 815px;
+	width: 400px;
+	overflow-y: auto;
+	z-index: 1;
+
+}
+
+.sidebar img{
+	width: 100%;
+	transition: transform 0.3s ease;
+}
+
+.sidebar img:hover{
+	transform: scale(1.1);
+	transform-origin: center;
+}
+.sidebar .wrapper{
+	overflow: hidden;
+	height:  28.5%;
+}
